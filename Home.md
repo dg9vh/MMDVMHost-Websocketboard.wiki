@@ -10,7 +10,7 @@ Also here will be some introduction to the functions of the dashboard.
 
 ### Installation
 
-[Step by Step Howto](Step by Step Howto)
+
 
 ### Troubleshooting
 
