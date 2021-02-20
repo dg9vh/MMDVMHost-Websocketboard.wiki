@@ -10,7 +10,7 @@ Also here will be some introduction to the functions of the dashboard.
 
 ### Installation
 
-
+[Step by Step Howto](https://github.com/dg9vh/MMDVMHost-Websocketboard/wiki/Step-by-Step-Howto)
 
 ### Troubleshooting
 
